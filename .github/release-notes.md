@@ -1,7 +1,7 @@
-A small fix for updating.
+A maintenance release. Nothing looks or works differently.
 
-**Fixes**
-- After an update, a tab that was already open kept running the previous version's dashboard until it was closed and reopened, so new pages and settings (like **Updates** in 1.5.0) didn't show up. Open pages now notice the new version and reload on their own.
+**Changes**
+- Built with Go 1.27.5 and the current versions of the libraries it uses (networking, encryption and SQLite).
 
 New in 1.5.0: **Updates** under Settings. **Check for updates** asks GitHub for the latest release, and **Update and restart** downloads it, checks it against `SHA256SUMS` and restarts LocalLanView. GitHub is only contacted when you press the button. It isn't available when LocalLanView dropped root after starting (`sudo`, `-run-as`) or got its rights from `setcap`; download the release by hand in that case.
 
